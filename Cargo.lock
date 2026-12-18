@@ -357,9 +357,9 @@ dependencies = [
 
 [[package]]
 name = "aws-sdk-cloudformation"
-version = "1.146.0"
+version = "1.147.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "16f06258084ccaeeb7b8eda0d4fca2316ba1e001d7529040aa12d008f848858a"
+checksum = "528c6be5314e1ffdf4223a6e7590330093a25a90d0473561d94ccd8bec7ea14e"
 dependencies = [
  "arc-swap",
  "aws-credential-types",
@@ -373,10 +373,8 @@ dependencies = [
  "aws-smithy-runtime-api",
  "aws-smithy-schema",
  "aws-smithy-types",
- "aws-smithy-xml",
  "aws-types",
  "fastrand",
- "http",
  "regex-lite",
  "tracing",
 ]
