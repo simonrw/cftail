@@ -22,6 +22,22 @@ In its usual mode, the program waits for stack events and prints with the same c
 
 With the `--nested` flag, any nested stacks will also be included in the output.
 
+### AWS profiles and endpoints
+
+Use `AWS_PROFILE` to select a profile from your shared AWS configuration.
+For a local CloudFormation endpoint, set `endpoint_url` in the profile in `~/.aws/config`.
+
+```ini
+[profile localstack]
+region = us-east-1
+endpoint_url = http://localhost:4566
+```
+
+Run `AWS_PROFILE=localstack cftail my-stack` to use that profile. A
+`cloudformation` entry in the profile's `services` section can also set the
+endpoint. Pass `--endpoint-url` to override the configured endpoint for one run.
+[AWS SDK endpoint configuration](https://docs.aws.amazon.com/sdkref/latest/guide/feature-ss-endpoints.html)
+
 ```
 cftail 0.7.0
 Simon Walker
